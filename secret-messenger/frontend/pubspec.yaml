@@ -1,0 +1,65 @@
+name: secret_messenger
+description: A privacy-first messenger with phone number authentication
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.0.5
+  
+  # HTTP & WebSocket
+  http: ^1.1.0
+  socket_io_client: ^2.0.3+1
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.0
+  
+  # UI Components
+  cupertino_icons: ^1.0.6
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  
+  # Phone & Contacts
+  phone_numbers_parser: ^8.1.0
+  contacts_service: ^0.6.3
+  permission_handler: ^11.0.1
+  
+  # Encryption
+  crypto: ^3.0.3
+  encrypt: ^5.0.1
+  
+  # Utilities
+  intl: ^0.18.1
+  uuid: ^4.1.0
+  logger: ^2.0.2+1
+  
+  # UI Enhancements
+  flutter_secure_storage: ^9.0.0
+  flutter_local_notifications: ^16.3.0
+  vibration: ^1.8.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+  
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: fonts/Roboto-Regular.ttf
+        - asset: fonts/Roboto-Bold.ttf
+          weight: 700
